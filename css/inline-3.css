@@ -1,0 +1,12 @@
+.App {
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+/* Chunky scrollbar */
+::-webkit-scrollbar { width: 12px; height: 12px; }
+::-webkit-scrollbar-track { background: #fff; border-left: 2px solid #000; }
+::-webkit-scrollbar-thumb { background: #000; border: 2px solid #fff; }
+::-webkit-scrollbar-thumb:hover { background: #FFE800; }
+
+/*# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8uL3NyYy9BcHAuY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBO0VBQ0UsaUJBQWlCO0VBQ2pCLG1CQUFtQjtBQUNyQjs7QUFFQSxxQkFBcUI7QUFDckIsc0JBQXNCLFdBQVcsRUFBRSxZQUFZLEVBQUU7QUFDakQsNEJBQTRCLGdCQUFnQixFQUFFLDJCQUEyQixFQUFFO0FBQzNFLDRCQUE0QixnQkFBZ0IsRUFBRSxzQkFBc0IsRUFBRTtBQUN0RSxrQ0FBa0MsbUJBQW1CLEVBQUUiLCJzb3VyY2VzQ29udGVudCI6WyIuQXBwIHtcbiAgbWluLWhlaWdodDogMTAwdmg7XG4gIGJhY2tncm91bmQ6ICNmZmZmZmY7XG59XG5cbi8qIENodW5reSBzY3JvbGxiYXIgKi9cbjo6LXdlYmtpdC1zY3JvbGxiYXIgeyB3aWR0aDogMTJweDsgaGVpZ2h0OiAxMnB4OyB9XG46Oi13ZWJraXQtc2Nyb2xsYmFyLXRyYWNrIHsgYmFja2dyb3VuZDogI2ZmZjsgYm9yZGVyLWxlZnQ6IDJweCBzb2xpZCAjMDAwOyB9XG46Oi13ZWJraXQtc2Nyb2xsYmFyLXRodW1iIHsgYmFja2dyb3VuZDogIzAwMDsgYm9yZGVyOiAycHggc29saWQgI2ZmZjsgfVxuOjotd2Via2l0LXNjcm9sbGJhci10aHVtYjpob3ZlciB7IGJhY2tncm91bmQ6ICNGRkU4MDA7IH1cbiJdLCJzb3VyY2VSb290IjoiIn0= */
